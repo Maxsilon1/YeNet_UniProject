@@ -1,0 +1,41 @@
+{
+  "mode": "checked",
+  "sources": {
+    "WOW": {
+      "original_sha256": "42c84a2f301d6ed6bd14fd928a7942dbaa72639f3934f3ad0f4acfb6d333417a",
+      "working_sha256": "bed4913defa9fc22ee08759f55799c3058ce09c34e4f8561ef32871dd70b3909",
+      "changes": [
+        "caller-controlled RNG",
+        "record and check entropy before sampling",
+        "hard boundary constraints (Inf instead of finite wetCost)",
+        "upper bracket cap 60; explicit failure",
+        "binary search cap 300"
+      ],
+      "origin": "DDE Lab supplied ZIP, matlab subfolder"
+    },
+    "S_UNIWARD": {
+      "original_sha256": "c69f7bab988d9bce33e7e3c601da1000ba17987c5844335ad9e681d010775a3a",
+      "working_sha256": "c65bd595029b6e70d439954fe83cc131ec0e37f815b56b6ecad30b9a7580401e",
+      "changes": [
+        "caller-controlled RNG",
+        "record and check entropy before sampling",
+        "hard boundary constraints (Inf instead of finite wetCost)",
+        "upper bracket cap 60; explicit failure",
+        "binary search cap 300"
+      ],
+      "origin": "DDE Lab supplied ZIP, matlab subfolder"
+    },
+    "HILL": {
+      "original_sha256": "cd0c2ee8f625f59f4b82dc9f8262614827c4a97149f7302e93be160a5a19ac02",
+      "working_sha256": "7f9cda1a7bbf1874c6ef3d18a0947aaf8d79afbea034189e14bb1e330e9d8aa0",
+      "changes": [
+        "caller-controlled RNG",
+        "record and check entropy before sampling",
+        "hard boundary constraints (Inf instead of finite wetCost)",
+        "upper bracket cap 60; explicit failure",
+        "binary search cap 300"
+      ],
+      "origin": "HILL text supplied by user; whitespace normalized in bundled copy"
+    }
+  }
+}

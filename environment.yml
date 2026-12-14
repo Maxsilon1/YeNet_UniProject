@@ -1,0 +1,18 @@
+name: yenet-stego
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=1.26.*
+  - pillow>=10,<12
+  - scipy=1.13.*
+  - matplotlib>=3.8,<4
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.4
+  # GNU Octave + image: installed via apt, see SETUP_RU.md.
+  # Legacy conseal backup intentionally excluded from the reference pipeline.
